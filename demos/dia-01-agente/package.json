@@ -1,0 +1,14 @@
+{
+  "name": "dia-01-agente",
+  "version": "1.0.0",
+  "description": "Demo del día 1 de Adviento Agéntico: un carrito con pruebas en rojo para arreglar con un agente.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
