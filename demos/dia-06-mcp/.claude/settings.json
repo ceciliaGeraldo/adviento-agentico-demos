@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__adviento__concepto_del_dia",
+      "mcp__adviento__buscar_concepto"
+    ]
+  }
+}

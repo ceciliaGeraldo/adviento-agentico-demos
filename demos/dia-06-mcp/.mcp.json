@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "adviento": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["${CLAUDE_PROJECT_DIR:-.}/servidor.js"]
+    }
+  }
+}
