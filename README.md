@@ -22,7 +22,7 @@ Las demos no comparten dependencias entre sí: cada carpeta funciona por separad
 
 | Día | Concepto | Estado | Carpeta |
 | --- | --- | --- | --- |
-| 1 | Agente | Próximamente | `demos/dia-01-agente/` |
+| 1 | Agente | Listo | [`demos/dia-01-agente/`](demos/dia-01-agente/) |
 | 2 | Harness | Próximamente | `demos/dia-02-harness/` |
 | 3 | Ingeniería de contexto | Próximamente | `demos/dia-03-ingenieria-de-contexto/` |
 | 4 | Ventana de contexto | Próximamente | `demos/dia-04-ventana-de-contexto/` |
