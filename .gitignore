@@ -1,0 +1,19 @@
+# Dependencias
+node_modules/
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Variables de entorno y secretos
+.env
+.env.*
+
+# Configuración local de Claude Code (no se versiona)
+.claude/settings.local.json
+
+# Registros
+*.log
+npm-debug.log*
