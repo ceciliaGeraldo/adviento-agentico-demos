@@ -1,0 +1,500 @@
+2026-12-01T08:00:00Z INFO  /envio pedido=4016 ms=156 cache renovada
+2026-12-01T08:00:07Z INFO  /carrito pedido=4208 ms=56 consulta al catalogo completada
+2026-12-01T08:00:14Z INFO  /carrito pedido=4536 ms=212 consulta al catalogo completada
+2026-12-01T08:00:21Z INFO  /pago pedido=4976 ms=300 tiempo de respuesta dentro del limite
+2026-12-01T08:00:28Z INFO  /pago pedido=4712 ms=20 cache renovada
+2026-12-01T08:00:35Z INFO  /pago pedido=4656 ms=300 consulta al catalogo completada
+2026-12-01T08:00:42Z INFO  /pago pedido=4112 ms=144 sesion validada
+2026-12-01T08:00:49Z INFO  /pago pedido=4328 ms=136 sesion validada
+2026-12-01T08:00:56Z INFO  /carrito pedido=4624 ms=116 consulta al catalogo completada
+2026-12-01T08:01:03Z INFO  /pago pedido=4720 ms=252 tiempo de respuesta dentro del limite
+2026-12-01T08:01:10Z INFO  /pago pedido=4200 ms=188 consulta al catalogo completada
+2026-12-01T08:01:17Z INFO  /carrito pedido=4776 ms=156 cache renovada
+2026-12-01T08:01:24Z INFO  /pago pedido=4360 ms=216 consulta al catalogo completada
+2026-12-01T08:01:31Z INFO  /cuenta pedido=4712 ms=20 consulta al catalogo completada
+2026-12-01T08:01:38Z INFO  /cuenta pedido=4600 ms=212 cache renovada
+2026-12-01T08:01:45Z INFO  /pago pedido=4344 ms=152 cache renovada
+2026-12-01T08:01:52Z INFO  /pago pedido=4680 ms=248 solicitud atendida
+2026-12-01T08:01:59Z INFO  /cuenta pedido=4760 ms=208 consulta al catalogo completada
+2026-12-01T08:02:06Z INFO  /carrito pedido=4784 ms=272 solicitud atendida
+2026-12-01T08:02:13Z INFO  /cuenta pedido=4249 ms=260 cache renovada
+2026-12-01T08:02:20Z INFO  /cuenta pedido=4760 ms=272 solicitud atendida
+2026-12-01T08:02:27Z INFO  /pago pedido=4344 ms=148 solicitud atendida
+2026-12-01T08:02:34Z INFO  /pago pedido=4600 ms=148 solicitud atendida
+2026-12-01T08:02:41Z INFO  /carrito pedido=4376 ms=316 consulta al catalogo completada
+2026-12-01T08:02:48Z INFO  /cuenta pedido=4568 ms=248 cache renovada
+2026-12-01T08:02:55Z INFO  /cuenta pedido=4048 ms=248 consulta al catalogo completada
+2026-12-01T08:03:02Z INFO  /pago pedido=4392 ms=180 tiempo de respuesta dentro del limite
+2026-12-01T08:03:09Z INFO  /cuenta pedido=4464 ms=248 consulta al catalogo completada
+2026-12-01T08:03:16Z INFO  /pago pedido=4544 ms=44 solicitud atendida
+2026-12-01T08:03:23Z INFO  /pago pedido=4072 ms=108 tiempo de respuesta dentro del limite
+2026-12-01T08:03:30Z INFO  /carrito pedido=4408 ms=204 solicitud atendida
+2026-12-01T08:03:37Z INFO  /cuenta pedido=4448 ms=140 solicitud atendida
+2026-12-01T08:03:44Z INFO  /pago pedido=4920 ms=304 tiempo de respuesta dentro del limite
+2026-12-01T08:03:51Z INFO  /pago pedido=4536 ms=220 solicitud atendida
+2026-12-01T08:03:58Z INFO  /cuenta pedido=4328 ms=28 solicitud atendida
+2026-12-01T08:04:05Z INFO  /carrito pedido=4296 ms=136 cache renovada
+2026-12-01T08:04:12Z INFO  /carrito pedido=4344 ms=284 tiempo de respuesta dentro del limite
+2026-12-01T08:04:19Z INFO  /pago pedido=4208 ms=128 solicitud atendida
+2026-12-01T08:04:26Z INFO  /pago pedido=4816 ms=128 tiempo de respuesta dentro del limite
+2026-12-01T08:04:33Z INFO  /carrito pedido=4784 ms=56 cache renovada
+2026-12-01T08:04:40Z INFO  /pago pedido=4568 ms=84 sesion validada
+2026-12-01T08:04:47Z INFO  /carrito pedido=4664 ms=280 cache renovada
+2026-12-01T08:04:54Z INFO  /cuenta pedido=4864 ms=32 sesion validada
+2026-12-01T08:05:01Z INFO  /pago pedido=4096 ms=308 cache renovada
+2026-12-01T08:05:08Z INFO  /pago pedido=4200 ms=260 tiempo de respuesta dentro del limite
+2026-12-01T08:05:15Z INFO  /cuenta pedido=4704 ms=108 consulta al catalogo completada
+2026-12-01T08:05:22Z INFO  /pago pedido=4688 ms=212 sesion validada
+2026-12-01T08:05:29Z INFO  /carrito pedido=4848 ms=248 cache renovada
+2026-12-01T08:05:36Z INFO  /pago pedido=4456 ms=176 consulta al catalogo completada
+2026-12-01T08:05:43Z INFO  /pago pedido=4776 ms=272 solicitud atendida
+2026-12-01T08:05:50Z INFO  /pago pedido=4904 ms=104 sesion validada
+2026-12-01T08:05:57Z INFO  /cuenta pedido=4560 ms=224 solicitud atendida
+2026-12-01T08:06:04Z INFO  /carrito pedido=4080 ms=256 sesion validada
+2026-12-01T08:06:11Z INFO  /cuenta pedido=4912 ms=204 sesion validada
+2026-12-01T08:06:18Z INFO  /carrito pedido=4392 ms=32 cache renovada
+2026-12-01T08:06:25Z INFO  /pago pedido=4480 ms=204 cache renovada
+2026-12-01T08:06:32Z INFO  /carrito pedido=4488 ms=56 cache renovada
+2026-12-01T08:06:39Z INFO  /cuenta pedido=4808 ms=236 cache renovada
+2026-12-01T08:06:46Z INFO  /carrito pedido=4952 ms=288 sesion validada
+2026-12-01T08:06:53Z INFO  /pago pedido=4024 ms=128 tiempo de respuesta dentro del limite
+2026-12-01T08:07:00Z INFO  /carrito pedido=4888 ms=184 sesion validada
+2026-12-01T08:07:07Z INFO  /carrito pedido=4528 ms=176 consulta al catalogo completada
+2026-12-01T08:07:14Z INFO  /carrito pedido=4360 ms=184 solicitud atendida
+2026-12-01T08:07:21Z INFO  /cuenta pedido=4928 ms=148 solicitud atendida
+2026-12-01T08:07:28Z INFO  /carrito pedido=4360 ms=248 consulta al catalogo completada
+2026-12-01T08:07:35Z INFO  /pago pedido=4312 ms=168 sesion validada
+2026-12-01T08:07:42Z INFO  /cuenta pedido=4264 ms=144 consulta al catalogo completada
+2026-12-01T08:07:49Z INFO  /carrito pedido=4352 ms=72 consulta al catalogo completada
+2026-12-01T08:07:56Z INFO  /cuenta pedido=4704 ms=96 cache renovada
+2026-12-01T08:08:03Z INFO  /cuenta pedido=4200 ms=36 consulta al catalogo completada
+2026-12-01T08:08:10Z INFO  /pago pedido=4848 ms=240 sesion validada
+2026-12-01T08:08:17Z INFO  /carrito pedido=4176 ms=252 sesion validada
+2026-12-01T08:08:24Z INFO  /pago pedido=4056 ms=68 cache renovada
+2026-12-01T08:08:31Z INFO  /carrito pedido=4040 ms=216 tiempo de respuesta dentro del limite
+2026-12-01T08:08:38Z INFO  /cuenta pedido=4464 ms=36 solicitud atendida
+2026-12-01T08:08:45Z INFO  /pago pedido=4936 ms=256 consulta al catalogo completada
+2026-12-01T08:08:52Z INFO  /pago pedido=4592 ms=172 cache renovada
+2026-12-01T08:08:59Z INFO  /carrito pedido=4088 ms=288 consulta al catalogo completada
+2026-12-01T08:09:06Z INFO  /carrito pedido=4080 ms=236 cache renovada
+2026-12-01T08:09:13Z INFO  /pago pedido=4712 ms=212 solicitud atendida
+2026-12-01T08:09:20Z INFO  /cuenta pedido=4768 ms=176 solicitud atendida
+2026-12-01T08:09:27Z INFO  /cuenta pedido=4832 ms=260 tiempo de respuesta dentro del limite
+2026-12-01T08:09:34Z INFO  /pago pedido=4944 ms=140 cache renovada
+2026-12-01T08:09:41Z INFO  /carrito pedido=4912 ms=164 consulta al catalogo completada
+2026-12-01T08:09:48Z INFO  /cuenta pedido=4528 ms=24 sesion validada
+2026-12-01T08:09:55Z INFO  /pago pedido=4704 ms=244 tiempo de respuesta dentro del limite
+2026-12-01T08:10:02Z INFO  /pago pedido=4408 ms=68 solicitud atendida
+2026-12-01T08:10:09Z INFO  /cuenta pedido=4888 ms=184 sesion validada
+2026-12-01T08:10:16Z INFO  /carrito pedido=4552 ms=40 sesion validada
+2026-12-01T08:10:23Z INFO  /carrito pedido=4432 ms=220 sesion validada
+2026-12-01T08:10:30Z INFO  /cuenta pedido=4672 ms=180 solicitud atendida
+2026-12-01T08:10:37Z INFO  /carrito pedido=4072 ms=132 sesion validada
+2026-12-01T08:10:44Z INFO  /cuenta pedido=4200 ms=88 consulta al catalogo completada
+2026-12-01T08:10:51Z INFO  /carrito pedido=4264 ms=64 sesion validada
+2026-12-01T08:10:58Z INFO  /pago pedido=4016 ms=36 sesion validada
+2026-12-01T08:11:05Z INFO  /cuenta pedido=4016 ms=136 tiempo de respuesta dentro del limite
+2026-12-01T08:11:12Z INFO  /carrito pedido=4608 ms=284 consulta al catalogo completada
+2026-12-01T08:11:19Z INFO  /carrito pedido=4840 ms=52 tiempo de respuesta dentro del limite
+2026-12-01T08:11:26Z INFO  /pago pedido=4976 ms=40 solicitud atendida
+2026-12-01T08:11:33Z INFO  /pago pedido=4280 ms=144 sesion validada
+2026-12-01T08:11:40Z INFO  /pago pedido=4224 ms=36 solicitud atendida
+2026-12-01T08:11:47Z INFO  /carrito pedido=4640 ms=168 cache renovada
+2026-12-01T08:11:54Z INFO  /pago pedido=4704 ms=140 solicitud atendida
+2026-12-01T08:12:01Z INFO  /carrito pedido=4408 ms=88 cache renovada
+2026-12-01T08:12:08Z INFO  /cuenta pedido=4184 ms=300 consulta al catalogo completada
+2026-12-01T08:12:15Z INFO  /cuenta pedido=4992 ms=124 cache renovada
+2026-12-01T08:12:22Z INFO  /carrito pedido=4560 ms=216 solicitud atendida
+2026-12-01T08:12:29Z INFO  /pago pedido=4776 ms=248 consulta al catalogo completada
+2026-12-01T08:12:36Z INFO  /carrito pedido=4696 ms=284 sesion validada
+2026-12-01T08:12:43Z INFO  /pago pedido=4552 ms=76 cache renovada
+2026-12-01T08:12:50Z INFO  /carrito pedido=4016 ms=256 tiempo de respuesta dentro del limite
+2026-12-01T08:12:57Z INFO  /cuenta pedido=4584 ms=224 solicitud atendida
+2026-12-01T08:13:04Z INFO  /cuenta pedido=4464 ms=288 tiempo de respuesta dentro del limite
+2026-12-01T08:13:11Z INFO  /carrito pedido=4456 ms=252 cache renovada
+2026-12-01T08:13:18Z INFO  /pago pedido=4720 ms=100 consulta al catalogo completada
+2026-12-01T08:13:25Z INFO  /cuenta pedido=4936 ms=260 consulta al catalogo completada
+2026-12-01T08:13:32Z INFO  /pago pedido=4592 ms=277 consulta al catalogo completada
+2026-12-01T08:13:39Z INFO  /carrito pedido=4808 ms=148 consulta al catalogo completada
+2026-12-01T08:13:46Z INFO  /pago pedido=4080 ms=228 solicitud atendida
+2026-12-01T08:13:53Z INFO  /pago pedido=4960 ms=288 tiempo de respuesta dentro del limite
+2026-12-01T08:14:00Z INFO  /cuenta pedido=4096 ms=24 consulta al catalogo completada
+2026-12-01T08:14:07Z INFO  /cuenta pedido=4632 ms=280 cache renovada
+2026-12-01T08:14:14Z INFO  /carrito pedido=4848 ms=312 tiempo de respuesta dentro del limite
+2026-12-01T08:14:21Z INFO  /cuenta pedido=4160 ms=36 tiempo de respuesta dentro del limite
+2026-12-01T08:14:28Z INFO  /cuenta pedido=4880 ms=256 consulta al catalogo completada
+2026-12-01T08:14:35Z INFO  /cuenta pedido=4912 ms=60 tiempo de respuesta dentro del limite
+2026-12-01T08:14:42Z INFO  /cuenta pedido=4312 ms=132 sesion validada
+2026-12-01T08:14:49Z INFO  /cuenta pedido=4552 ms=140 tiempo de respuesta dentro del limite
+2026-12-01T08:14:56Z INFO  /carrito pedido=4944 ms=32 tiempo de respuesta dentro del limite
+2026-12-01T08:15:03Z INFO  /cuenta pedido=4536 ms=72 solicitud atendida
+2026-12-01T08:15:10Z INFO  /carrito pedido=4984 ms=268 tiempo de respuesta dentro del limite
+2026-12-01T08:15:17Z INFO  /pago pedido=4672 ms=228 consulta al catalogo completada
+2026-12-01T08:15:24Z INFO  /pago pedido=4344 ms=88 sesion validada
+2026-12-01T08:15:31Z INFO  /pago pedido=4776 ms=220 solicitud atendida
+2026-12-01T08:15:38Z INFO  /pago pedido=4960 ms=124 cache renovada
+2026-12-01T08:15:45Z INFO  /carrito pedido=4616 ms=240 sesion validada
+2026-12-01T08:15:52Z INFO  /cuenta pedido=4752 ms=76 solicitud atendida
+2026-12-01T08:15:59Z INFO  /carrito pedido=4896 ms=216 consulta al catalogo completada
+2026-12-01T08:16:06Z INFO  /pago pedido=4992 ms=28 tiempo de respuesta dentro del limite
+2026-12-01T08:16:13Z INFO  /carrito pedido=4584 ms=260 tiempo de respuesta dentro del limite
+2026-12-01T08:16:20Z INFO  /cuenta pedido=4616 ms=224 cache renovada
+2026-12-01T08:16:27Z INFO  /pago pedido=4560 ms=88 cache renovada
+2026-12-01T08:16:34Z INFO  /carrito pedido=4688 ms=28 cache renovada
+2026-12-01T08:16:41Z INFO  /cuenta pedido=4752 ms=28 sesion validada
+2026-12-01T08:16:48Z INFO  /carrito pedido=4472 ms=308 consulta al catalogo completada
+2026-12-01T08:16:55Z INFO  /pago pedido=4912 ms=284 consulta al catalogo completada
+2026-12-01T08:17:02Z INFO  /cuenta pedido=4968 ms=84 solicitud atendida
+2026-12-01T08:17:09Z INFO  /carrito pedido=4624 ms=200 solicitud atendida
+2026-12-01T08:17:16Z INFO  /cuenta pedido=4552 ms=120 sesion validada
+2026-12-01T08:17:23Z INFO  /carrito pedido=4328 ms=124 consulta al catalogo completada
+2026-12-01T08:17:30Z INFO  /pago pedido=4456 ms=196 consulta al catalogo completada
+2026-12-01T08:17:37Z INFO  /carrito pedido=4656 ms=36 tiempo de respuesta dentro del limite
+2026-12-01T08:17:44Z INFO  /cuenta pedido=4744 ms=40 consulta al catalogo completada
+2026-12-01T08:17:51Z INFO  /carrito pedido=4096 ms=100 consulta al catalogo completada
+2026-12-01T08:17:58Z INFO  /cuenta pedido=4248 ms=152 tiempo de respuesta dentro del limite
+2026-12-01T08:18:05Z INFO  /pago pedido=4728 ms=200 sesion validada
+2026-12-01T08:18:12Z INFO  /cuenta pedido=4248 ms=184 solicitud atendida
+2026-12-01T08:18:19Z INFO  /carrito pedido=4528 ms=176 solicitud atendida
+2026-12-01T08:18:26Z INFO  /pago pedido=4168 ms=156 tiempo de respuesta dentro del limite
+2026-12-01T08:18:33Z INFO  /carrito pedido=4328 ms=144 sesion validada
+2026-12-01T08:18:40Z INFO  /pago pedido=4120 ms=300 solicitud atendida
+2026-12-01T08:18:47Z INFO  /cuenta pedido=4064 ms=148 solicitud atendida
+2026-12-01T08:18:54Z INFO  /pago pedido=4240 ms=216 solicitud atendida
+2026-12-01T08:19:01Z INFO  /pago pedido=4760 ms=312 tiempo de respuesta dentro del limite
+2026-12-01T08:19:08Z INFO  /cuenta pedido=4528 ms=92 consulta al catalogo completada
+2026-12-01T08:19:15Z INFO  /carrito pedido=4096 ms=36 cache renovada
+2026-12-01T08:19:22Z INFO  /cuenta pedido=4792 ms=240 consulta al catalogo completada
+2026-12-01T08:19:29Z INFO  /cuenta pedido=4128 ms=232 consulta al catalogo completada
+2026-12-01T08:19:36Z INFO  /pago pedido=4600 ms=124 tiempo de respuesta dentro del limite
+2026-12-01T08:19:43Z INFO  /pago pedido=4688 ms=236 tiempo de respuesta dentro del limite
+2026-12-01T08:19:50Z INFO  /pago pedido=4064 ms=240 sesion validada
+2026-12-01T08:19:57Z INFO  /cuenta pedido=4560 ms=276 solicitud atendida
+2026-12-01T08:20:04Z INFO  /cuenta pedido=4016 ms=240 tiempo de respuesta dentro del limite
+2026-12-01T08:20:11Z INFO  /cuenta pedido=4168 ms=188 sesion validada
+2026-12-01T08:20:18Z INFO  /carrito pedido=4416 ms=60 consulta al catalogo completada
+2026-12-01T08:20:25Z INFO  /carrito pedido=4600 ms=248 cache renovada
+2026-12-01T08:20:32Z INFO  /carrito pedido=4984 ms=292 sesion validada
+2026-12-01T08:20:39Z INFO  /carrito pedido=4512 ms=28 solicitud atendida
+2026-12-01T08:20:46Z INFO  /pago pedido=4608 ms=200 consulta al catalogo completada
+2026-12-01T08:20:53Z INFO  /cuenta pedido=4576 ms=304 solicitud atendida
+2026-12-01T08:21:00Z INFO  /carrito pedido=4184 ms=248 consulta al catalogo completada
+2026-12-01T08:21:07Z INFO  /pago pedido=4224 ms=240 cache renovada
+2026-12-01T08:21:14Z INFO  /cuenta pedido=4768 ms=76 solicitud atendida
+2026-12-01T08:21:21Z INFO  /cuenta pedido=4168 ms=200 consulta al catalogo completada
+2026-12-01T08:21:28Z INFO  /carrito pedido=4456 ms=96 sesion validada
+2026-12-01T08:21:35Z INFO  /cuenta pedido=4672 ms=228 consulta al catalogo completada
+2026-12-01T08:21:42Z INFO  /pago pedido=4856 ms=120 consulta al catalogo completada
+2026-12-01T08:21:49Z INFO  /cuenta pedido=4104 ms=100 cache renovada
+2026-12-01T08:21:56Z INFO  /carrito pedido=4360 ms=260 cache renovada
+2026-12-01T08:22:03Z INFO  /pago pedido=4792 ms=148 tiempo de respuesta dentro del limite
+2026-12-01T08:22:10Z INFO  /cuenta pedido=4864 ms=96 tiempo de respuesta dentro del limite
+2026-12-01T08:22:17Z INFO  /pago pedido=4888 ms=204 cache renovada
+2026-12-01T08:22:24Z INFO  /pago pedido=4872 ms=88 sesion validada
+2026-12-01T08:22:31Z INFO  /carrito pedido=4704 ms=140 solicitud atendida
+2026-12-01T08:22:38Z INFO  /pago pedido=4720 ms=300 tiempo de respuesta dentro del limite
+2026-12-01T08:22:45Z INFO  /cuenta pedido=4504 ms=20 cache renovada
+2026-12-01T08:22:52Z INFO  /pago pedido=4264 ms=128 solicitud atendida
+2026-12-01T08:22:59Z INFO  /pago pedido=4504 ms=128 solicitud atendida
+2026-12-01T08:23:06Z INFO  /carrito pedido=4592 ms=244 sesion validada
+2026-12-01T08:23:13Z INFO  /carrito pedido=4328 ms=148 cache renovada
+2026-12-01T08:23:20Z INFO  /cuenta pedido=4936 ms=300 consulta al catalogo completada
+2026-12-01T08:23:27Z INFO  /carrito pedido=4096 ms=44 solicitud atendida
+2026-12-01T08:23:34Z INFO  /carrito pedido=4592 ms=92 cache renovada
+2026-12-01T08:23:41Z INFO  /carrito pedido=4144 ms=44 consulta al catalogo completada
+2026-12-01T08:23:48Z INFO  /carrito pedido=4960 ms=304 sesion validada
+2026-12-01T08:23:55Z INFO  /cuenta pedido=4384 ms=72 solicitud atendida
+2026-12-01T08:24:02Z INFO  /pago pedido=4512 ms=56 consulta al catalogo completada
+2026-12-01T08:24:09Z INFO  /pago pedido=4968 ms=28 consulta al catalogo completada
+2026-12-01T08:24:16Z INFO  /cuenta pedido=4688 ms=48 solicitud atendida
+2026-12-01T08:24:23Z INFO  /cuenta pedido=4304 ms=208 consulta al catalogo completada
+2026-12-01T08:24:30Z INFO  /carrito pedido=4944 ms=112 sesion validada
+2026-12-01T08:24:37Z INFO  /cuenta pedido=4944 ms=292 consulta al catalogo completada
+2026-12-01T08:24:44Z INFO  /carrito pedido=4544 ms=120 sesion validada
+2026-12-01T08:24:51Z INFO  /pago pedido=4360 ms=48 consulta al catalogo completada
+2026-12-01T08:24:58Z INFO  /cuenta pedido=4680 ms=20 cache renovada
+2026-12-01T08:25:05Z INFO  /pago pedido=4904 ms=68 consulta al catalogo completada
+2026-12-01T08:25:12Z INFO  /carrito pedido=4288 ms=124 sesion validada
+2026-12-01T08:25:19Z INFO  /cuenta pedido=4456 ms=56 solicitud atendida
+2026-12-01T08:25:26Z INFO  /pago pedido=4576 ms=72 consulta al catalogo completada
+2026-12-01T08:25:33Z INFO  /carrito pedido=4840 ms=288 solicitud atendida
+2026-12-01T08:25:40Z INFO  /pago pedido=4880 ms=228 consulta al catalogo completada
+2026-12-01T08:25:47Z INFO  /pago pedido=4976 ms=40 solicitud atendida
+2026-12-01T08:25:54Z INFO  /cuenta pedido=4312 ms=292 tiempo de respuesta dentro del limite
+2026-12-01T08:26:01Z INFO  /pago pedido=4288 ms=232 sesion validada
+2026-12-01T08:26:08Z INFO  /cuenta pedido=4408 ms=188 consulta al catalogo completada
+2026-12-01T08:26:15Z INFO  /pago pedido=4776 ms=72 consulta al catalogo completada
+2026-12-01T08:26:22Z INFO  /carrito pedido=4048 ms=228 cache renovada
+2026-12-01T08:26:29Z INFO  /pago pedido=4656 ms=288 tiempo de respuesta dentro del limite
+2026-12-01T08:26:36Z INFO  /carrito pedido=4392 ms=160 tiempo de respuesta dentro del limite
+2026-12-01T08:26:43Z INFO  /pago pedido=4248 ms=236 sesion validada
+2026-12-01T08:26:50Z INFO  /pago pedido=4856 ms=284 solicitud atendida
+2026-12-01T08:26:57Z INFO  /cuenta pedido=4576 ms=180 tiempo de respuesta dentro del limite
+2026-12-01T08:27:04Z INFO  /cuenta pedido=4528 ms=156 cache renovada
+2026-12-01T08:27:11Z INFO  /cuenta pedido=4672 ms=184 solicitud atendida
+2026-12-01T08:27:18Z INFO  /carrito pedido=4616 ms=212 solicitud atendida
+2026-12-01T08:27:25Z INFO  /pago pedido=4840 ms=224 solicitud atendida
+2026-12-01T08:27:32Z INFO  /cuenta pedido=4784 ms=72 solicitud atendida
+2026-12-01T08:27:39Z INFO  /carrito pedido=4056 ms=40 cache renovada
+2026-12-01T08:27:46Z INFO  /carrito pedido=4176 ms=256 tiempo de respuesta dentro del limite
+2026-12-01T08:27:53Z INFO  /cuenta pedido=4928 ms=292 tiempo de respuesta dentro del limite
+2026-12-01T08:28:00Z INFO  /carrito pedido=4296 ms=96 sesion validada
+2026-12-01T08:28:07Z INFO  /pago pedido=4712 ms=128 consulta al catalogo completada
+2026-12-01T08:28:14Z INFO  /pago pedido=4736 ms=300 solicitud atendida
+2026-12-01T08:28:21Z INFO  /pago pedido=4016 ms=132 cache renovada
+2026-12-01T08:28:28Z INFO  /pago pedido=4064 ms=228 cache renovada
+2026-12-01T08:28:35Z INFO  /pago pedido=4232 ms=160 tiempo de respuesta dentro del limite
+2026-12-01T08:28:42Z INFO  /carrito pedido=4848 ms=304 tiempo de respuesta dentro del limite
+2026-12-01T08:28:49Z INFO  /pago pedido=4032 ms=128 sesion validada
+2026-12-01T08:28:56Z INFO  /pago pedido=4208 ms=152 consulta al catalogo completada
+2026-12-01T08:29:03Z INFO  /cuenta pedido=4936 ms=164 consulta al catalogo completada
+2026-12-01T08:29:10Z INFO  /catalogo pedido=4416 ms=272 consulta al catalogo completada
+2026-12-01T08:29:17Z INFO  /carrito pedido=4168 ms=152 tiempo de respuesta dentro del limite
+2026-12-01T08:29:24Z INFO  /pago pedido=4680 ms=32 solicitud atendida
+2026-12-01T08:29:31Z INFO  /pago pedido=4416 ms=84 tiempo de respuesta dentro del limite
+2026-12-01T08:29:38Z INFO  /cuenta pedido=4392 ms=80 sesion validada
+2026-12-01T08:29:45Z INFO  /cuenta pedido=4920 ms=300 solicitud atendida
+2026-12-01T08:29:52Z INFO  /carrito pedido=4616 ms=192 solicitud atendida
+2026-12-01T08:29:59Z INFO  /cuenta pedido=4152 ms=172 solicitud atendida
+2026-12-01T08:30:06Z INFO  /pago pedido=4568 ms=112 tiempo de respuesta dentro del limite
+2026-12-01T08:30:13Z INFO  /carrito pedido=4344 ms=296 cache renovada
+2026-12-01T08:30:20Z INFO  /cuenta pedido=4488 ms=140 cache renovada
+2026-12-01T08:30:27Z INFO  /carrito pedido=4208 ms=24 tiempo de respuesta dentro del limite
+2026-12-01T08:30:34Z INFO  /cuenta pedido=4352 ms=40 tiempo de respuesta dentro del limite
+2026-12-01T08:30:41Z INFO  /carrito pedido=4128 ms=168 solicitud atendida
+2026-12-01T08:30:48Z INFO  /pago pedido=4672 ms=232 tiempo de respuesta dentro del limite
+2026-12-01T08:30:55Z INFO  /cuenta pedido=4560 ms=120 tiempo de respuesta dentro del limite
+2026-12-01T08:31:02Z INFO  /cuenta pedido=4424 ms=140 cache renovada
+2026-12-01T08:31:09Z INFO  /carrito pedido=4224 ms=136 tiempo de respuesta dentro del limite
+2026-12-01T08:31:16Z INFO  /carrito pedido=4568 ms=136 tiempo de respuesta dentro del limite
+2026-12-01T08:31:23Z INFO  /pago pedido=4824 ms=28 tiempo de respuesta dentro del limite
+2026-12-01T08:31:30Z INFO  /pago pedido=4400 ms=212 tiempo de respuesta dentro del limite
+2026-12-01T08:31:37Z INFO  /pago pedido=4608 ms=280 cache renovada
+2026-12-01T08:31:44Z INFO  /cuenta pedido=4432 ms=172 cache renovada
+2026-12-01T08:31:51Z INFO  /carrito pedido=4561 ms=76 tiempo de respuesta dentro del limite
+2026-12-01T08:31:58Z INFO  /carrito pedido=4992 ms=260 cache renovada
+2026-12-01T08:32:05Z INFO  /carrito pedido=4360 ms=132 solicitud atendida
+2026-12-01T08:32:12Z INFO  /pago pedido=4904 ms=256 cache renovada
+2026-12-01T08:32:19Z INFO  /cuenta pedido=4736 ms=76 solicitud atendida
+2026-12-01T08:32:26Z INFO  /carrito pedido=4152 ms=288 cache renovada
+2026-12-01T08:32:33Z INFO  /pago pedido=4008 ms=192 sesion validada
+2026-12-01T08:32:40Z INFO  /carrito pedido=4744 ms=296 solicitud atendida
+2026-12-01T08:32:47Z INFO  /pago pedido=4616 ms=88 tiempo de respuesta dentro del limite
+2026-12-01T08:32:54Z INFO  /carrito pedido=4760 ms=160 tiempo de respuesta dentro del limite
+2026-12-01T08:33:01Z INFO  /carrito pedido=4896 ms=56 solicitud atendida
+2026-12-01T08:33:08Z INFO  /pago pedido=4608 ms=264 tiempo de respuesta dentro del limite
+2026-12-01T08:33:15Z INFO  /cuenta pedido=4064 ms=316 solicitud atendida
+2026-12-01T08:33:22Z INFO  /carrito pedido=4848 ms=260 consulta al catalogo completada
+2026-12-01T08:33:29Z INFO  /cuenta pedido=4144 ms=220 tiempo de respuesta dentro del limite
+2026-12-01T08:33:36Z INFO  /cuenta pedido=4840 ms=300 tiempo de respuesta dentro del limite
+2026-12-01T08:33:43Z INFO  /pago pedido=4488 ms=296 solicitud atendida
+2026-12-01T08:33:50Z INFO  /carrito pedido=4664 ms=72 cache renovada
+2026-12-01T08:33:57Z INFO  /carrito pedido=4712 ms=252 sesion validada
+2026-12-01T08:34:04Z INFO  /carrito pedido=4112 ms=232 tiempo de respuesta dentro del limite
+2026-12-01T08:34:11Z INFO  /carrito pedido=4328 ms=112 cache renovada
+2026-12-01T08:34:18Z INFO  /carrito pedido=4464 ms=124 consulta al catalogo completada
+2026-12-01T08:34:25Z INFO  /carrito pedido=4632 ms=292 tiempo de respuesta dentro del limite
+2026-12-01T08:34:32Z INFO  /cuenta pedido=4696 ms=144 cache renovada
+2026-12-01T08:34:39Z INFO  /cuenta pedido=4056 ms=68 cache renovada
+2026-12-01T08:34:46Z INFO  /cuenta pedido=4664 ms=164 cache renovada
+2026-12-01T08:34:53Z INFO  /carrito pedido=4808 ms=112 solicitud atendida
+2026-12-01T08:35:00Z INFO  /pago pedido=4488 ms=68 solicitud atendida
+2026-12-01T08:35:07Z INFO  /pago pedido=4936 ms=172 consulta al catalogo completada
+2026-12-01T08:35:14Z INFO  /pago pedido=4424 ms=80 solicitud atendida
+2026-12-01T08:35:21Z INFO  /pago pedido=4880 ms=96 consulta al catalogo completada
+2026-12-01T08:35:28Z INFO  /cuenta pedido=4712 ms=88 solicitud atendida
+2026-12-01T08:35:35Z INFO  /pago pedido=4080 ms=24 tiempo de respuesta dentro del limite
+2026-12-01T08:35:42Z INFO  /cuenta pedido=4680 ms=68 consulta al catalogo completada
+2026-12-01T08:35:49Z INFO  /pago pedido=4080 ms=60 cache renovada
+2026-12-01T08:35:56Z INFO  /pago pedido=4032 ms=252 tiempo de respuesta dentro del limite
+2026-12-01T08:36:03Z INFO  /cuenta pedido=4184 ms=60 cache renovada
+2026-12-01T08:36:10Z INFO  /carrito pedido=4128 ms=176 cache renovada
+2026-12-01T08:36:17Z INFO  /cuenta pedido=4000 ms=144 tiempo de respuesta dentro del limite
+2026-12-01T08:36:24Z INFO  /cuenta pedido=4544 ms=44 cache renovada
+2026-12-01T08:36:31Z INFO  /pago pedido=4256 ms=60 sesion validada
+2026-12-01T08:36:38Z INFO  /cuenta pedido=4608 ms=228 solicitud atendida
+2026-12-01T08:36:45Z INFO  /cuenta pedido=4800 ms=160 solicitud atendida
+2026-12-01T08:36:52Z INFO  /carrito pedido=4368 ms=208 sesion validada
+2026-12-01T08:36:59Z INFO  /carrito pedido=4208 ms=224 cache renovada
+2026-12-01T08:37:06Z INFO  /carrito pedido=4984 ms=136 cache renovada
+2026-12-01T08:37:13Z INFO  /carrito pedido=4288 ms=164 tiempo de respuesta dentro del limite
+2026-12-01T08:37:20Z INFO  /cuenta pedido=4856 ms=76 cache renovada
+2026-12-01T08:37:27Z INFO  /pago pedido=4680 ms=276 cache renovada
+2026-12-01T08:37:34Z INFO  /cuenta pedido=4920 ms=116 sesion validada
+2026-12-01T08:37:41Z INFO  /pago pedido=4016 ms=220 tiempo de respuesta dentro del limite
+2026-12-01T08:37:48Z INFO  /cuenta pedido=4232 ms=164 consulta al catalogo completada
+2026-12-01T08:37:55Z INFO  /pago pedido=4480 ms=116 solicitud atendida
+2026-12-01T08:38:02Z INFO  /pago pedido=4576 ms=44 tiempo de respuesta dentro del limite
+2026-12-01T08:38:09Z INFO  /pago pedido=4824 ms=24 solicitud atendida
+2026-12-01T08:38:16Z INFO  /cuenta pedido=4088 ms=284 sesion validada
+2026-12-01T08:38:23Z INFO  /cuenta pedido=4048 ms=56 solicitud atendida
+2026-12-01T08:38:30Z INFO  /carrito pedido=4768 ms=100 consulta al catalogo completada
+2026-12-01T08:38:37Z INFO  /cuenta pedido=4800 ms=200 solicitud atendida
+2026-12-01T08:38:44Z INFO  /cuenta pedido=4472 ms=152 solicitud atendida
+2026-12-01T08:38:51Z INFO  /carrito pedido=4488 ms=40 tiempo de respuesta dentro del limite
+2026-12-01T08:38:58Z INFO  /cuenta pedido=4912 ms=208 consulta al catalogo completada
+2026-12-01T08:39:05Z INFO  /carrito pedido=4400 ms=288 consulta al catalogo completada
+2026-12-01T08:39:12Z INFO  /cuenta pedido=4288 ms=188 consulta al catalogo completada
+2026-12-01T08:39:19Z INFO  /cuenta pedido=4417 ms=28 consulta al catalogo completada
+2026-12-01T08:39:26Z INFO  /carrito pedido=4680 ms=232 cache renovada
+2026-12-01T08:39:33Z INFO  /cuenta pedido=4712 ms=188 tiempo de respuesta dentro del limite
+2026-12-01T08:39:40Z INFO  /carrito pedido=4720 ms=124 cache renovada
+2026-12-01T08:39:47Z INFO  /pago pedido=4416 ms=288 tiempo de respuesta dentro del limite
+2026-12-01T08:39:54Z INFO  /carrito pedido=4280 ms=44 cache renovada
+2026-12-01T08:40:01Z INFO  /cuenta pedido=4104 ms=52 sesion validada
+2026-12-01T08:40:08Z INFO  /pago pedido=4528 ms=204 consulta al catalogo completada
+2026-12-01T08:40:15Z INFO  /carrito pedido=4104 ms=20 consulta al catalogo completada
+2026-12-01T08:40:22Z INFO  /cuenta pedido=4248 ms=108 cache renovada
+2026-12-01T08:40:29Z INFO  /pago pedido=4096 ms=160 cache renovada
+2026-12-01T08:40:36Z INFO  /carrito pedido=4104 ms=168 tiempo de respuesta dentro del limite
+2026-12-01T08:40:43Z INFO  /cuenta pedido=4648 ms=148 consulta al catalogo completada
+2026-12-01T08:40:50Z INFO  /cuenta pedido=4176 ms=184 solicitud atendida
+2026-12-01T08:40:57Z INFO  /cuenta pedido=4976 ms=76 cache renovada
+2026-12-01T08:41:04Z INFO  /carrito pedido=4472 ms=228 sesion validada
+2026-12-01T08:41:11Z INFO  /pago pedido=4360 ms=112 tiempo de respuesta dentro del limite
+2026-12-01T08:41:18Z INFO  /cuenta pedido=4280 ms=172 cache renovada
+2026-12-01T08:41:25Z INFO  /cuenta pedido=4104 ms=88 tiempo de respuesta dentro del limite
+2026-12-01T08:41:32Z INFO  /pago pedido=4344 ms=196 sesion validada
+2026-12-01T08:41:39Z INFO  /cuenta pedido=4816 ms=308 tiempo de respuesta dentro del limite
+2026-12-01T08:41:46Z INFO  /cuenta pedido=4896 ms=116 consulta al catalogo completada
+2026-12-01T08:41:53Z INFO  /carrito pedido=4704 ms=252 cache renovada
+2026-12-01T08:42:00Z INFO  /pago pedido=4024 ms=24 solicitud atendida
+2026-12-01T08:42:07Z INFO  /carrito pedido=4024 ms=200 sesion validada
+2026-12-01T08:42:14Z INFO  /cuenta pedido=4800 ms=48 tiempo de respuesta dentro del limite
+2026-12-01T08:42:21Z INFO  /cuenta pedido=4072 ms=308 consulta al catalogo completada
+2026-12-01T08:42:28Z INFO  /carrito pedido=4128 ms=32 sesion validada
+2026-12-01T08:42:35Z INFO  /pago pedido=4176 ms=20 tiempo de respuesta dentro del limite
+2026-12-01T08:42:42Z INFO  /pago pedido=4136 ms=128 sesion validada
+2026-12-01T08:42:49Z INFO  /pago pedido=4880 ms=120 tiempo de respuesta dentro del limite
+2026-12-01T08:42:56Z INFO  /cuenta pedido=4944 ms=216 sesion validada
+2026-12-01T08:43:03Z INFO  /carrito pedido=4888 ms=36 sesion validada
+2026-12-01T08:43:10Z INFO  /cuenta pedido=4744 ms=128 sesion validada
+2026-12-01T08:43:17Z INFO  /cuenta pedido=4640 ms=88 consulta al catalogo completada
+2026-12-01T08:43:24Z INFO  /carrito pedido=4160 ms=56 tiempo de respuesta dentro del limite
+2026-12-01T08:43:31Z INFO  /pago pedido=4392 ms=192 consulta al catalogo completada
+2026-12-01T08:43:38Z INFO  /carrito pedido=4616 ms=28 cache renovada
+2026-12-01T08:43:45Z INFO  /pago pedido=4928 ms=20 solicitud atendida
+2026-12-01T08:43:52Z INFO  /carrito pedido=4296 ms=176 consulta al catalogo completada
+2026-12-01T08:43:59Z INFO  /pago pedido=4928 ms=144 cache renovada
+2026-12-01T08:44:06Z INFO  /carrito pedido=4632 ms=116 cache renovada
+2026-12-01T08:44:13Z INFO  /carrito pedido=4216 ms=132 solicitud atendida
+2026-12-01T08:44:20Z INFO  /carrito pedido=4336 ms=112 solicitud atendida
+2026-12-01T08:44:27Z INFO  /carrito pedido=4488 ms=252 tiempo de respuesta dentro del limite
+2026-12-01T08:44:34Z INFO  /carrito pedido=4080 ms=260 tiempo de respuesta dentro del limite
+2026-12-01T08:44:41Z INFO  /pago pedido=4720 ms=20 tiempo de respuesta dentro del limite
+2026-12-01T08:44:48Z INFO  /carrito pedido=4064 ms=268 solicitud atendida
+2026-12-01T08:44:55Z INFO  /pago pedido=4608 ms=152 solicitud atendida
+2026-12-01T08:45:02Z INFO  /carrito pedido=4912 ms=272 sesion validada
+2026-12-01T08:45:09Z INFO  /cuenta pedido=4048 ms=240 cache renovada
+2026-12-01T08:45:16Z INFO  /carrito pedido=4352 ms=301 cache renovada
+2026-12-01T08:45:23Z INFO  /pago pedido=4720 ms=284 cache renovada
+2026-12-01T08:45:30Z INFO  /carrito pedido=4832 ms=288 sesion validada
+2026-12-01T08:45:37Z INFO  /carrito pedido=4424 ms=152 cache renovada
+2026-12-01T08:45:44Z INFO  /cuenta pedido=4608 ms=20 solicitud atendida
+2026-12-01T08:45:51Z INFO  /carrito pedido=4816 ms=212 consulta al catalogo completada
+2026-12-01T08:45:58Z INFO  /cuenta pedido=4632 ms=72 cache renovada
+2026-12-01T08:46:05Z INFO  /carrito pedido=4576 ms=156 tiempo de respuesta dentro del limite
+2026-12-01T08:46:12Z INFO  /cuenta pedido=4400 ms=216 tiempo de respuesta dentro del limite
+2026-12-01T08:46:19Z INFO  /pago pedido=4000 ms=288 cache renovada
+2026-12-01T08:46:26Z INFO  /carrito pedido=4928 ms=204 cache renovada
+2026-12-01T08:46:33Z INFO  /carrito pedido=4480 ms=32 tiempo de respuesta dentro del limite
+2026-12-01T08:46:40Z INFO  /pago pedido=4136 ms=56 tiempo de respuesta dentro del limite
+2026-12-01T08:46:47Z INFO  /pago pedido=4512 ms=172 cache renovada
+2026-12-01T08:46:54Z INFO  /pago pedido=4224 ms=92 solicitud atendida
+2026-12-01T08:47:01Z INFO  /carrito pedido=4888 ms=144 consulta al catalogo completada
+2026-12-01T08:47:08Z INFO  /cuenta pedido=4680 ms=100 cache renovada
+2026-12-01T08:47:15Z INFO  /cuenta pedido=4432 ms=216 tiempo de respuesta dentro del limite
+2026-12-01T08:47:22Z INFO  /pago pedido=4224 ms=268 tiempo de respuesta dentro del limite
+2026-12-01T08:47:29Z INFO  /cuenta pedido=4664 ms=120 sesion validada
+2026-12-01T08:47:36Z INFO  /pago pedido=4376 ms=216 solicitud atendida
+2026-12-01T08:47:43Z INFO  /cuenta pedido=4256 ms=168 tiempo de respuesta dentro del limite
+2026-12-01T08:47:50Z INFO  /cuenta pedido=4312 ms=164 tiempo de respuesta dentro del limite
+2026-12-01T08:47:57Z INFO  /carrito pedido=4368 ms=192 tiempo de respuesta dentro del limite
+2026-12-01T08:48:04Z INFO  /pago pedido=4024 ms=36 sesion validada
+2026-12-01T08:48:11Z INFO  /carrito pedido=4456 ms=132 consulta al catalogo completada
+2026-12-01T08:48:18Z INFO  /carrito pedido=4352 ms=192 tiempo de respuesta dentro del limite
+2026-12-01T08:48:25Z INFO  /carrito pedido=4648 ms=140 cache renovada
+2026-12-01T08:48:32Z INFO  /pago pedido=4032 ms=264 solicitud atendida
+2026-12-01T08:48:39Z INFO  /pago pedido=4352 ms=100 cache renovada
+2026-12-01T08:48:46Z INFO  /cuenta pedido=4976 ms=224 tiempo de respuesta dentro del limite
+2026-12-01T08:48:53Z INFO  /cuenta pedido=4328 ms=188 consulta al catalogo completada
+2026-12-01T08:49:00Z INFO  /pago pedido=4632 ms=304 sesion validada
+2026-12-01T08:49:07Z INFO  /carrito pedido=4776 ms=248 cache renovada
+2026-12-01T08:49:14Z INFO  /cuenta pedido=4728 ms=44 tiempo de respuesta dentro del limite
+2026-12-01T08:49:21Z INFO  /cuenta pedido=4248 ms=196 solicitud atendida
+2026-12-01T08:49:28Z INFO  /carrito pedido=4440 ms=308 cache renovada
+2026-12-01T08:49:35Z INFO  /cuenta pedido=4408 ms=244 sesion validada
+2026-12-01T08:49:42Z INFO  /pago pedido=4768 ms=112 solicitud atendida
+2026-12-01T08:49:49Z INFO  /cuenta pedido=4960 ms=80 consulta al catalogo completada
+2026-12-01T08:49:56Z INFO  /carrito pedido=4760 ms=108 cache renovada
+2026-12-01T08:50:03Z INFO  /cuenta pedido=4144 ms=52 sesion validada
+2026-12-01T08:50:10Z INFO  /cuenta pedido=4984 ms=160 tiempo de respuesta dentro del limite
+2026-12-01T08:50:17Z INFO  /carrito pedido=4488 ms=96 sesion validada
+2026-12-01T08:50:24Z INFO  /cuenta pedido=4472 ms=32 cache renovada
+2026-12-01T08:50:31Z INFO  /cuenta pedido=4880 ms=272 consulta al catalogo completada
+2026-12-01T08:50:38Z INFO  /pago pedido=4208 ms=80 solicitud atendida
+2026-12-01T08:50:45Z INFO  /cuenta pedido=4408 ms=72 solicitud atendida
+2026-12-01T08:50:52Z INFO  /cuenta pedido=4848 ms=64 sesion validada
+2026-12-01T08:50:59Z INFO  /cuenta pedido=4272 ms=220 sesion validada
+2026-12-01T08:51:06Z INFO  /cuenta pedido=4296 ms=304 solicitud atendida
+2026-12-01T08:51:13Z INFO  /pago pedido=4864 ms=124 solicitud atendida
+2026-12-01T08:51:20Z INFO  /cuenta pedido=4008 ms=256 tiempo de respuesta dentro del limite
+2026-12-01T08:51:27Z INFO  /pago pedido=4080 ms=60 consulta al catalogo completada
+2026-12-01T08:51:34Z INFO  /cuenta pedido=4736 ms=104 cache renovada
+2026-12-01T08:51:41Z INFO  /pago pedido=4832 ms=184 consulta al catalogo completada
+2026-12-01T08:51:48Z INFO  /cuenta pedido=4736 ms=84 sesion validada
+2026-12-01T08:51:55Z INFO  /carrito pedido=4448 ms=80 cache renovada
+2026-12-01T08:52:02Z INFO  /pago pedido=4400 ms=180 sesion validada
+2026-12-01T08:52:09Z INFO  /carrito pedido=4968 ms=56 solicitud atendida
+2026-12-01T08:52:16Z INFO  /pago pedido=4944 ms=244 cache renovada
+2026-12-01T08:52:23Z INFO  /pago pedido=4216 ms=180 consulta al catalogo completada
+2026-12-01T08:52:30Z INFO  /cuenta pedido=4616 ms=300 solicitud atendida
+2026-12-01T08:52:37Z INFO  /pago pedido=4920 ms=184 sesion validada
+2026-12-01T08:52:44Z INFO  /cuenta pedido=4544 ms=256 consulta al catalogo completada
+2026-12-01T08:52:51Z INFO  /pago pedido=4592 ms=144 sesion validada
+2026-12-01T08:52:58Z INFO  /carrito pedido=4848 ms=156 solicitud atendida
+2026-12-01T08:53:05Z INFO  /cuenta pedido=4376 ms=300 sesion validada
+2026-12-01T08:53:12Z INFO  /cuenta pedido=4272 ms=276 consulta al catalogo completada
+2026-12-01T08:53:19Z INFO  /pago pedido=4592 ms=296 solicitud atendida
+2026-12-01T08:53:26Z INFO  /pago pedido=4312 ms=208 solicitud atendida
+2026-12-01T08:53:33Z INFO  /carrito pedido=4800 ms=220 solicitud atendida
+2026-12-01T08:53:40Z INFO  /pago pedido=4784 ms=308 cache renovada
+2026-12-01T08:53:47Z INFO  /cuenta pedido=4304 ms=64 tiempo de respuesta dentro del limite
+2026-12-01T08:53:54Z INFO  /pago pedido=4344 ms=36 sesion validada
+2026-12-01T08:54:01Z INFO  /pago pedido=4856 ms=264 solicitud atendida
+2026-12-01T08:54:08Z INFO  /carrito pedido=4720 ms=308 cache renovada
+2026-12-01T08:54:15Z INFO  /pago pedido=4632 ms=216 cache renovada
+2026-12-01T08:54:22Z INFO  /cuenta pedido=4696 ms=104 cache renovada
+2026-12-01T08:54:29Z INFO  /cuenta pedido=4648 ms=296 cache renovada
+2026-12-01T08:54:36Z INFO  /pago pedido=4472 ms=60 cache renovada
+2026-12-01T08:54:43Z INFO  /pago pedido=4280 ms=188 cache renovada
+2026-12-01T08:54:50Z INFO  /pago pedido=4536 ms=240 consulta al catalogo completada
+2026-12-01T08:54:57Z INFO  /cuenta pedido=4984 ms=196 consulta al catalogo completada
+2026-12-01T08:55:04Z INFO  /cuenta pedido=4096 ms=276 cache renovada
+2026-12-01T08:55:11Z INFO  /cuenta pedido=4080 ms=48 tiempo de respuesta dentro del limite
+2026-12-01T08:55:18Z INFO  /carrito pedido=4392 ms=168 solicitud atendida
+2026-12-01T08:55:25Z INFO  /pago pedido=4456 ms=268 solicitud atendida
+2026-12-01T08:55:32Z INFO  /pago pedido=4352 ms=20 consulta al catalogo completada
+2026-12-01T08:55:39Z INFO  /pago pedido=4168 ms=204 cache renovada
+2026-12-01T08:55:46Z INFO  /pago pedido=4848 ms=312 cache renovada
+2026-12-01T08:55:53Z INFO  /pago pedido=4008 ms=296 consulta al catalogo completada
+2026-12-01T08:56:00Z INFO  /cuenta pedido=4032 ms=248 sesion validada
+2026-12-01T08:56:07Z INFO  /carrito pedido=4928 ms=88 tiempo de respuesta dentro del limite
+2026-12-01T08:56:14Z INFO  /carrito pedido=4776 ms=60 tiempo de respuesta dentro del limite
+2026-12-01T08:56:21Z INFO  /cuenta pedido=4952 ms=132 cache renovada
+2026-12-01T08:56:28Z INFO  /carrito pedido=4832 ms=296 cache renovada
+2026-12-01T08:56:35Z INFO  /pago pedido=4272 ms=236 sesion validada
+2026-12-01T08:56:42Z INFO  /pago pedido=4424 ms=196 consulta al catalogo completada
+2026-12-01T08:56:49Z INFO  /carrito pedido=4680 ms=248 cache renovada
+2026-12-01T08:56:56Z INFO  /pago pedido=4984 ms=140 consulta al catalogo completada
+2026-12-01T08:57:03Z INFO  /pago pedido=4776 ms=220 solicitud atendida
+2026-12-01T08:57:10Z INFO  /carrito pedido=4376 ms=152 sesion validada
+2026-12-01T08:57:17Z INFO  /carrito pedido=4472 ms=308 consulta al catalogo completada
+2026-12-01T08:57:24Z INFO  /cuenta pedido=4168 ms=200 consulta al catalogo completada
+2026-12-01T08:57:31Z INFO  /cuenta pedido=4000 ms=168 sesion validada
+2026-12-01T08:57:38Z INFO  /cuenta pedido=4256 ms=140 consulta al catalogo completada
+2026-12-01T08:57:45Z INFO  /cuenta pedido=4632 ms=216 solicitud atendida
+2026-12-01T08:57:52Z INFO  /pago pedido=4464 ms=276 cache renovada
+2026-12-01T08:57:59Z INFO  /cuenta pedido=4784 ms=316 cache renovada
+2026-12-01T08:58:06Z INFO  /pago pedido=4448 ms=116 consulta al catalogo completada
+2026-12-01T08:58:13Z INFO  /carrito pedido=4264 ms=180 cache renovada

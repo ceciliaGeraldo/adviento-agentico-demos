@@ -1,0 +1,14 @@
+{
+  "name": "dia-05-herramientas",
+  "version": "1.0.0",
+  "description": "Demo del día 5 de Adviento Agéntico: el mismo carrito roto, arreglado con distintos conjuntos de herramientas.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "dia-06-mcp",
+  "version": "1.0.0",
+  "description": "Demo del día 6 de Adviento Agéntico: un servidor MCP mínimo por stdio conectado a Claude Code.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.4.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.4.0"
+  }
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "dia": 1,
+    "concepto": "Agente",
+    "resumen": "Un modelo que recibe un objetivo, usa herramientas y repite el ciclo de actuar y observar hasta cumplirlo, dentro de límites definidos.",
+    "carpeta": "demos/dia-01-agente/"
+  },
+  {
+    "dia": 2,
+    "concepto": "Harness",
+    "resumen": "Todo lo que rodea al modelo y define cómo trabaja: instrucciones, herramientas, permisos y el ciclo que lo ejecuta. Mismo modelo, otro harness, otro comportamiento.",
+    "carpeta": "demos/dia-02-harness/"
+  },
+  {
+    "dia": 3,
+    "concepto": "Ingeniería de contexto",
+    "resumen": "Decidir qué información entra a la ventana del modelo y cuándo: reglas de lectura, notas curadas y búsquedas delegadas en lugar de cargarlo todo.",
+    "carpeta": "demos/dia-03-ingenieria-de-contexto/"
+  },
+  {
+    "dia": 4,
+    "concepto": "Ventana de contexto",
+    "resumen": "El límite de tokens que el modelo puede considerar a la vez. Cuando se llena, hay que resumir (compactar) o empezar de nuevo.",
+    "carpeta": "demos/dia-04-ventana-de-contexto/"
+  },
+  {
+    "dia": 5,
+    "concepto": "Herramientas",
+    "resumen": "Las acciones que el harness pone a disposición del agente (leer, editar, ejecutar). Lo que el agente puede hacer depende de ellas.",
+    "carpeta": "demos/dia-05-herramientas/"
+  },
+  {
+    "dia": 6,
+    "concepto": "MCP",
+    "resumen": "Model Context Protocol: un estándar abierto para conectar agentes con herramientas y datos externos mediante servidores.",
+    "carpeta": "demos/dia-06-mcp/"
+  },
+  {
+    "dia": 7,
+    "concepto": "Skills",
+    "resumen": "Paquetes de instrucciones y scripts que el agente carga solo cuando la tarea los necesita.",
+    "carpeta": "demos/dia-07-skills/"
+  },
+  {
+    "dia": 8,
+    "concepto": "A2A",
+    "resumen": "Agent2Agent: un protocolo para que agentes de distintos sistemas se descubran y se deleguen tareas entre sí.",
+    "carpeta": "demos/dia-08-a2a/"
+  },
+  {
+    "dia": 9,
+    "concepto": "Subagentes",
+    "resumen": "Agentes especializados con su propio contexto a los que el agente principal delega tareas y de los que recibe solo un resumen.",
+    "carpeta": "demos/dia-09-subagentes/"
+  },
+  {
+    "dia": 10,
+    "concepto": "Workflow vs agente",
+    "resumen": "Un workflow sigue pasos fijos definidos en código; un agente decide los pasos. Cada uno gana en situaciones distintas.",
+    "carpeta": "demos/dia-10-workflow-vs-agente/"
+  },
+  {
+    "dia": 11,
+    "concepto": "Memoria entre sesiones",
+    "resumen": "Guardar el progreso en archivos para que una tarea larga pueda retomarse en una sesión nueva sin perder el hilo.",
+    "carpeta": "demos/dia-11-memoria-entre-sesiones/"
+  },
+  {
+    "dia": 12,
+    "concepto": "Generador y evaluador",
+    "resumen": "Un agente produce el trabajo y otro lo evalúa con una rúbrica; el ciclo se repite hasta que pasa.",
+    "carpeta": "demos/dia-12-generador-y-evaluador/"
+  },
+  {
+    "dia": 13,
+    "concepto": "Plugins de agentes",
+    "resumen": "Empaquetar agentes, skills, servidores MCP y configuración en una unidad instalable y versionada.",
+    "carpeta": "demos/dia-13-plugins-de-agentes/"
+  },
+  {
+    "dia": 14,
+    "concepto": "Sandbox y permisos",
+    "resumen": "Reglas que permiten, piden confirmación o prohíben acciones, y aislamiento que limita lo que el agente puede tocar.",
+    "carpeta": "demos/dia-14-sandbox-y-permisos/"
+  },
+  {
+    "dia": 15,
+    "concepto": "Evals del harness",
+    "resumen": "Una suite de tareas con puntaje para medir si un cambio en el harness lo mejora o lo empeora.",
+    "carpeta": "demos/dia-15-evals-del-harness/"
+  },
+  {
+    "dia": 16,
+    "concepto": "Telemetría",
+    "resumen": "Registrar lo que hace el agente (herramientas, resultados, versión del harness) para poder analizarlo después.",
+    "carpeta": "demos/dia-16-telemetria/"
+  },
+  {
+    "dia": 17,
+    "concepto": "Feedback flywheel",
+    "resumen": "Usar la telemetría y los fallos de las evals para decidir qué mejorar en el harness, en un ciclo continuo.",
+    "carpeta": "demos/dia-17-feedback-flywheel/"
+  },
+  {
+    "dia": 18,
+    "concepto": "Harness que se mejora solo",
+    "resumen": "Un agente propone cambios a su propio harness, que solo se aceptan si pasan las evals y con aprobación humana.",
+    "carpeta": "demos/dia-18-harness-que-se-mejora-solo/"
+  },
+  {
+    "dia": 19,
+    "concepto": "Shadow IT con IA",
+    "resumen": "Configuraciones de agentes no oficiales que aparecen en los repositorios de una organización sin control central.",
+    "carpeta": "demos/dia-19-shadow-it-con-ia/"
+  },
+  {
+    "dia": 20,
+    "concepto": "Harness empresarial",
+    "resumen": "Un camino dorado: configuración gestionada, políticas y enrutamiento de modelos comunes para toda la organización.",
+    "carpeta": "demos/dia-20-harness-empresarial/"
+  },
+  {
+    "dia": 21,
+    "concepto": "El harness es un producto",
+    "resumen": "Tratar el harness como software: con dueño, versiones, changelog y evals.",
+    "carpeta": "demos/dia-21-el-harness-es-un-producto/"
+  },
+  {
+    "dia": 22,
+    "concepto": "Identidad del agente",
+    "resumen": "Darle al agente una identidad propia con permisos de alcance mínimo y registro de lo que hace.",
+    "carpeta": "demos/dia-22-identidad-del-agente/"
+  },
+  {
+    "dia": 23,
+    "concepto": "Radio de impacto",
+    "resumen": "Cuánto puede afectar un agente si se equivoca, según lo que su configuración le deja tocar.",
+    "carpeta": "demos/dia-23-radio-de-impacto/"
+  },
+  {
+    "dia": 24,
+    "concepto": "Deuda de configuración",
+    "resumen": "Configuración de agentes acumulada sin dueño ni documentación, que nadie se atreve a cambiar.",
+    "carpeta": "demos/dia-24-deuda-de-configuracion/"
+  }
+]
